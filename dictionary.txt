@@ -1,3 +1,48 @@
+# CSCE 1101 Assignment 2 - F1: Egyptian Arabizi Dictionary
+#
+# File format:
+# preferred_spelling<TAB>frequency
+#
+# Dictionary methodology:
+# The dictionary was manually curated with AI assistance.
+# It contains commonly used Egyptian Arabizi words and English
+# words frequently mixed into everyday Egyptian conversations.
+#
+# The vocabulary covers:
+# - Pronouns and question words
+# - Common verbs and expressions
+# - Greetings and social interactions
+# - Time, dates and locations
+# - University, studying and programming
+# - Transportation, food and shopping
+# - Feelings and descriptions
+# - Common English words and chat expressions
+#
+# Frequency methodology:
+# The frequency values are relative estimates, not measured
+# corpus statistics or actual message counts.
+#
+# The values were assigned according to the expected frequency
+# of use in everyday Egyptian conversations and messages.
+# Higher values indicate words expected to be used more often.
+#
+# The original frequency values supplied for this dictionary
+# are preserved. They are used by the suggestion-ranking
+# algorithm to prioritize more common words when appropriate.
+#
+# Each entry contains one preferred spelling and its frequency.
+# Alternative spellings may exist because Arabizi has no
+# universally standardized spelling system.
+#
+# Lines beginning with # are comments and must be ignored
+# by the dictionary-loading function.
+#
+# AI assistance was used to help organize and generate vocabulary.
+# The original AI-assisted word-list conversation should be
+# submitted separately as required by the assignment.
+#
+# Dictionary entries start below.
+
 listen 96
 card 76
 music 86
